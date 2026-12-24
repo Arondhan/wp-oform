@@ -51,6 +51,13 @@ Footer links: Privacy, About, Contact (+ Terms/Disclosure if the site had them).
 - Sidebar (if any): search, latest posts, about box. No tag cloud with 4 odd tags, no demo ad, no social.
 - No image wider than the column (fix: width:100% style on figure/img), no broken/placeholder images.
 
+## 4a. Slugs and meta in a batch of link posts
+- Slugs, meta titles and meta descriptions must be different in structure from post to post, not one template with swapped words.
+- Vary the length: mix short, medium and long ones within a batch.
+- Vary where the key phrase sits: start, middle, end. The full phrase stays intact in the slug, meta title and meta description.
+- Vary the sentence shape: question, statement, list, first person, "how I ...", and so on.
+- Before publishing, read all slugs and meta of the batch side by side and rewrite any that look alike.
+
 ## 5. Visual quality gates (score each 0 = broken, 1 = weak, 2 = fine, 3 = good)
 1. Header: logo/name/menu aligned, nothing cut off, menu <= 5 items, no raw demo labels.
 2. Hero: real image, contrast OK, H1 readable at 390px.
